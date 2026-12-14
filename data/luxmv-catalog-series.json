@@ -1,0 +1,1354 @@
+{
+  "organization": "LuxMV",
+  "website": "https://www.luxmv.com",
+  "disambiguation": "Industrial machine vision LED lighting, strobe controller, and optical component manufacturer based in Shenzhen, China.",
+  "updated": "2026-12-14",
+  "total_series": 131,
+  "series": [
+    {
+      "id": "lxv-lbr",
+      "model_code": "LXV-LBR",
+      "name": "Arc Bar Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-lbr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-lbr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ldlb",
+      "model_code": "LXV-LDLB",
+      "name": "Bar Light With Build-in Overdrive",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-ldlb",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ldlb&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-nl",
+      "model_code": "LXV-NL",
+      "name": "Natural Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-nl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-nl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-swir",
+      "model_code": "LXV-SWIR",
+      "name": "Short Wavelength Infrared Light",
+      "category": "",
+      "families": [
+        "uv-ir-swir-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-swir",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-swir&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-pf",
+      "model_code": "LXV-PF",
+      "name": "High Power Strobe Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-pf",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-pf&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-sqr",
+      "model_code": "LXV-SQR",
+      "name": "Square Ring Light",
+      "category": "",
+      "families": [
+        "ring-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-sqr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-sqr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-sft",
+      "model_code": "LXV-SFT",
+      "name": "Arc-shaped Back Light",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-sft",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-sft&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-fdm",
+      "model_code": "LXV-FDM",
+      "name": "Flat Dome Shadowless Light",
+      "category": "",
+      "families": [
+        "dome-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-fdm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-fdm&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-brv",
+      "model_code": "LXV-BRV",
+      "name": "Pin Inspection Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-brv",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-brv&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2stl",
+      "model_code": "LXV-2STL",
+      "name": "Projection structure light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-2stl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2stl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-rn",
+      "model_code": "LXV-RN",
+      "name": "Configurable-Angle Ring Light",
+      "category": "",
+      "families": [
+        "ring-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-rn",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-rn&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-rnh",
+      "model_code": "LXV-RNH",
+      "name": "LXV-RNH High Power Ring Light",
+      "category": "",
+      "families": [
+        "ring-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-rnh",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-rnh&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-srn",
+      "model_code": "LXV-SRN",
+      "name": "Arc-shaped Light Vision System Lighting",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-srn",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-srn&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2hpr",
+      "model_code": "LXV-2HPR",
+      "name": "Ring Shadowless Light",
+      "category": "",
+      "families": [
+        "ring-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2hpr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2hpr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-fpr",
+      "model_code": "LXV-FPR",
+      "name": "Low Angle Shadowless Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-fpr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-fpr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-dml",
+      "model_code": "LXV-DML",
+      "name": "Multi-direction Shadowless Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-dml",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-dml&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-lfr",
+      "model_code": "LXV-LFR",
+      "name": "Flat Shadowless Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-lfr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-lfr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3dm",
+      "model_code": "LXV-3DM",
+      "name": "Dome Light",
+      "category": "",
+      "families": [
+        "dome-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3dm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3dm&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2fpq",
+      "model_code": "LXV-2FPQ",
+      "name": "Low-Angle Square Shadowless Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-2fpq",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2fpq&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2lfx",
+      "model_code": "LXV-2LFX",
+      "name": "Flat Dome Light",
+      "category": "",
+      "families": [
+        "dome-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2lfx",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2lfx&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2lfm",
+      "model_code": "LXV-LFM",
+      "name": "Striped Shadowless Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-2lfm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2lfm&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-rih",
+      "model_code": "LXV-RIH",
+      "name": "Four sides Industrial Led Light Bar",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-rih",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-rih&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-dl",
+      "model_code": "LXV-DL",
+      "name": "Arch Shadowless Light Flat Led Lamp",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-dl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-dl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4brh",
+      "model_code": "LXV-4BRH",
+      "name": "High-Intensity Bar Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4brh",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4brh&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4br",
+      "model_code": "LXV-4BR",
+      "name": "High Luminance Bar Light Machine Vision System",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4br",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4br&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4brs",
+      "model_code": "LXV-4BRS",
+      "name": "High Uniformity Bar Light Vision Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4brs",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4brs&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4brm",
+      "model_code": "LXV-4BRM",
+      "name": "Combined Bar Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4brm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4brm&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3coh",
+      "model_code": "LXV-3COH",
+      "name": "High Power Coaxial Light",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3coh",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3coh&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3con-n",
+      "model_code": "LXV-3CON",
+      "name": "Narrow Angle Coaxial Light Flat Led Lamp",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3con-n",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3con-n&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3coxr",
+      "model_code": "LXV-3COXR",
+      "name": "Right-angle Coaxial Light",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3coxr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3coxr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3cox-cp",
+      "model_code": "LXV-3COX-CP",
+      "name": "High Precision Coaxial Light",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3cox-cp",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3cox-cp&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3cox",
+      "model_code": "LXV-3COX",
+      "name": "Coaxial Light Vision System Lighting",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3cox",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3cox&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-copa",
+      "model_code": "LXV-COPA",
+      "name": "Collimated Coaxial Light",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-copa",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-copa&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2hsl",
+      "model_code": "LXV-2HSL",
+      "name": "2nd-Gen Collimated Collector Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-2hsl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2hsl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-hsl",
+      "model_code": "LXV-HSL",
+      "name": "Collimated Collector Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-hsl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-hsl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ml",
+      "model_code": "LXV-ML",
+      "name": "Micro Spot Collector Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-ml",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ml&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-hl",
+      "model_code": "LXV-HL",
+      "name": "High-Brightness Spot Collector Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-hl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-hl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3sl",
+      "model_code": "LXV-3SL",
+      "name": "3 Generation Spot Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-3sl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3sl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-rnmu",
+      "model_code": "LXV-RNMU",
+      "name": "Multi-angle Ring Light Vision System Lighting",
+      "category": "",
+      "families": [
+        "ring-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-rnmu",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-rnmu&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-aoi",
+      "model_code": "LXV-AOI",
+      "name": "AOI Light Inspection Lighting Equipment",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-aoi",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-aoi&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3fth",
+      "model_code": "LXV-3FTH",
+      "name": "Ultra Brightness Back Light",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3fth",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3fth&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4ftb-4ftr-3ftr",
+      "model_code": "LXV-4FTB/4FTR/3FTR",
+      "name": "Ring Back Light",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4ftb-4ftr-3ftr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4ftb-4ftr-3ftr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2ftc",
+      "model_code": "LXV-2FTC",
+      "name": "Ultrathin Flank Back Light",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2ftc",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2ftc&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4ft",
+      "model_code": "LXV-4FT",
+      "name": "Back Light Led Lights Products",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4ft",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4ft&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3ft",
+      "model_code": "LXV-3FT",
+      "name": "Customized Big Size Backlight Illumination",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3ft",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3ft&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3pft-4pft",
+      "model_code": "LXV-3PFT/4PFT",
+      "name": "Collimated Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3pft-4pft",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3pft-4pft&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-uv",
+      "model_code": "LXV-UV",
+      "name": "Ultraviolet Light",
+      "category": "",
+      "families": [
+        "uv-ir-swir-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-uv",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-uv&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-nir",
+      "model_code": "LXV-NIR",
+      "name": "Infrared Light Inspection Lighting Equipment",
+      "category": "",
+      "families": [
+        "uv-ir-swir-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-nir",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-nir&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ip",
+      "model_code": "LXV-IP",
+      "name": "Dust Proof Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-ip",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ip&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2lips",
+      "model_code": "LXV-2LIPS",
+      "name": "Long Distance Linear Light Flat Led Lamp",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-2lips",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2lips&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3linp",
+      "model_code": "LXV-3LINP",
+      "name": "Water Cooling Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3linp",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3linp&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4linh",
+      "model_code": "LXV-4LINH",
+      "name": "Ultra Brightness Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4linh",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4linh&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3linh",
+      "model_code": "LXV-3LINH",
+      "name": "Ultra Bright Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3linh",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3linh&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4lins",
+      "model_code": "LXV-4LINS",
+      "name": "4th-Gen High-Uniformity Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4lins",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4lins&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4linv",
+      "model_code": "LXV-4LINV",
+      "name": "Natural-Cooling High-Brightness Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4linv",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4linv&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2lins",
+      "model_code": "LXV-2LINS",
+      "name": "Compact High-Uniformity Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2lins",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2lins&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4lin",
+      "model_code": "LXV-4LIN",
+      "name": "Standard Natural-Cooling Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4lin",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4lin&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4linl",
+      "model_code": "LXV-3LINL",
+      "name": "Compact Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4linl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4linl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3linr",
+      "model_code": "LXV-3LINR",
+      "name": "Mini line scan light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3linr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3linr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4coxl-4cohl-3cohl-4cosl",
+      "model_code": "LXV-4COXL/4COHL/3COHL/4COSL",
+      "name": "Coaxial Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4coxl-4cohl-3cohl-4cosl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4coxl-4cohl-3cohl-4cosl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4lina",
+      "model_code": "LXV-4LINA",
+      "name": "Narrow Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4lina",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4lina&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4lit",
+      "model_code": "LXV-4LIT",
+      "name": "Oblique Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4lit",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4lit&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2lind",
+      "model_code": "LXV-2LIND",
+      "name": "Double-Angle Oblique Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2lind",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2lind&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3linm",
+      "model_code": "LXV-3LINM",
+      "name": "Combined Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3linm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3linm&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2mdl",
+      "model_code": "LXV-2MDL",
+      "name": "Small Tunnel Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2mdl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2mdl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2sdl",
+      "model_code": "LXV-2SDL",
+      "name": "Tunnel Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2sdl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2sdl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-dm",
+      "model_code": "LXV-DM",
+      "name": "Dome Diffuse Light",
+      "category": "",
+      "families": [
+        "dome-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-dm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-dm&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-rs",
+      "model_code": "LXV-RS",
+      "name": "Low-Angle Ring Light",
+      "category": "",
+      "families": [
+        "ring-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-rs",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-rs&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-rnf",
+      "model_code": "LXV-RNF",
+      "name": "Runway Track Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-rnf",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-rnf&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-rncox",
+      "model_code": "LXV-RNCOX",
+      "name": "Combined Ring & Coaxial Light",
+      "category": "",
+      "families": [
+        "ring-lights",
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-rncox",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-rncox&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ftcr",
+      "model_code": "LXV-FTCR",
+      "name": "Ultra-Thin Ring Flank Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-ftcr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ftcr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-coxl",
+      "model_code": "LXV-COXL",
+      "name": "Compact Air-Cooled Coaxial Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-coxl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-coxl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-lin",
+      "model_code": "LXV-LIN",
+      "name": "Halogen Line Scan Light",
+      "category": "",
+      "families": [
+        "line-scan-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-lin",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-lin&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2brmu",
+      "model_code": "LXV-2BRMU",
+      "name": "Multi-Angle Bar Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2brmu",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2brmu&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-dft",
+      "model_code": "LXV-DFT",
+      "name": "Double-Sided Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-dft",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-dft&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ftr",
+      "model_code": "LXV-FTR",
+      "name": "Ring Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-ftr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ftr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-slfr",
+      "model_code": "LXV-SLFR",
+      "name": "Arc-Shaped Flat Shadowless Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-slfr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-slfr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-cox",
+      "model_code": "LXV-COX",
+      "name": "Multi-Color Coaxial Light",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-cox",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-cox&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-dzgy",
+      "model_code": "LXV-DZGY",
+      "name": "Combined Multi-Geometry Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-dzgy",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-dzgy&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-dmr",
+      "model_code": "LXV-DMR",
+      "name": "Combined Dome & Ring Light",
+      "category": "",
+      "families": [
+        "ring-lights",
+        "dome-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-dmr",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-dmr&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-sp",
+      "model_code": "LXV-SP",
+      "name": "Customized Spot Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-sp",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-sp&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ft",
+      "model_code": "LXV-FT",
+      "name": "High-Luminance Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-ft",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ft&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-brh",
+      "model_code": "LXV-BRH",
+      "name": "Custom High-Power Bar Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-brh",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-brh&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2brs",
+      "model_code": "LXV-2BRS",
+      "name": "Three-Color Bar Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2brs",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2brs&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2br",
+      "model_code": "LXV-2BR",
+      "name": "Dual-Color Bar Light",
+      "category": "",
+      "families": [
+        "bar-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2br",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2br&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-brm",
+      "model_code": "LXV-BRM",
+      "name": "U-Shaped Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-brm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-brm&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ftb",
+      "model_code": "LXV-FTB",
+      "name": "Dual Rectangular Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-ftb",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ftb&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2pftb",
+      "model_code": "LXV-2PFTB",
+      "name": "Collimated Dual Rectangular Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2pftb",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2pftb&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3ftb",
+      "model_code": "LXV-3FTB",
+      "name": "Customized Dual Rectangular Backlight",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3ftb",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3ftb&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-hft",
+      "model_code": "LXV-HFT",
+      "name": "Customized Collimated Backlight Illumination",
+      "category": "",
+      "families": [
+        "backlights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-hft",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-hft&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-lcd",
+      "model_code": "LXV-LCD",
+      "name": "LCD Surface Inspection Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-lcd",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-lcd&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3drc",
+      "model_code": "LXV-3DRC",
+      "name": "3DRC Alternate Strobe Controller Light Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3drc",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3drc&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-4stu",
+      "model_code": "LXV-4STU",
+      "name": "4STU Brighten Strobe Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-4stu",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-4stu&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-apc",
+      "model_code": "LXV-APC",
+      "name": "APC Analog Controller Box High Power Led Strobe",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-apc",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-apc&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3dpc",
+      "model_code": "LXV-3DPC",
+      "name": "3DPC Digital Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3dpc",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3dpc&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2apc",
+      "model_code": "LXV-2APC",
+      "name": "2APC Analog Light Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2apc",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2apc&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3dpa",
+      "model_code": "LXV-3DPA",
+      "name": "3DPA High Power Constant Current Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3dpa",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3dpa&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3acc",
+      "model_code": "LXV-3ACC",
+      "name": "3ACC Constant Current Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3acc",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3acc&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2slg",
+      "model_code": "LXV-SLG",
+      "name": "Laser Fiber Light (light box)",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-2slg",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2slg&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2slg-rgb",
+      "model_code": "LXV-SLG-RGB",
+      "name": "RGB Fiber Optic Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-2slg-rgb",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2slg-rgb&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2slg-swir",
+      "model_code": "LXV-SLG-SWIR",
+      "name": "SWIR Fiber Optic Light",
+      "category": "",
+      "families": [
+        "uv-ir-swir-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2slg-swir",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2slg-swir&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-2slg-uv",
+      "model_code": "LXV-SLG-UV",
+      "name": "UV Fiber Optic Light",
+      "category": "",
+      "families": [
+        "uv-ir-swir-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-2slg-uv",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-2slg-uv&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-mhab",
+      "model_code": "LXV-MHAB",
+      "name": "Fiber Optic Light (Light Box)",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-mhab",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-mhab&intent=datasheet&request=step"
+    },
+    {
+      "id": "basler_ace_l_vision_inspection",
+      "model_code": "Basler_Ace_L_Vision_Inspection",
+      "name": "Basler Ace L Vision Inspection",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/basler_ace_l_vision_inspection",
+      "inquiry_url": "https://www.luxmv.com/contact?product=basler_ace_l_vision_inspection&intent=datasheet&request=step"
+    },
+    {
+      "id": "2_3___high_resolution_5_millio",
+      "model_code": "2_3___high_resolution_5_millio",
+      "name": "2/3 ” high resolution 5 million prime lens vision inspection",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/2_3___high_resolution_5_millio",
+      "inquiry_url": "https://www.luxmv.com/contact?product=2_3___high_resolution_5_millio&intent=datasheet&request=step"
+    },
+    {
+      "id": "1_inch_high_resolution_20_mill",
+      "model_code": "1_inch_high_resolution_20_mill",
+      "name": "1.1-inch 20 MP Industrial Lens",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/1_inch_high_resolution_20_mill",
+      "inquiry_url": "https://www.luxmv.com/contact?product=1_inch_high_resolution_20_mill&intent=datasheet&request=step"
+    },
+    {
+      "id": "1_1_inch_microspur_12_million_",
+      "model_code": "1_1_inch_microspur_12_million_",
+      "name": "1.1 inch microspur 12 million industrial lenses vision inspection",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/1_1_inch_microspur_12_million_",
+      "inquiry_url": "https://www.luxmv.com/contact?product=1_1_inch_microspur_12_million_&intent=datasheet&request=step"
+    },
+    {
+      "id": "standard_5_million_telecentric",
+      "model_code": "Standard_5_million_telecentric",
+      "name": "Standard 5 million telecentric lenses vision inspection",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/standard_5_million_telecentric",
+      "inquiry_url": "https://www.luxmv.com/contact?product=standard_5_million_telecentric&intent=datasheet&request=step"
+    },
+    {
+      "id": "f_mount_29_million_lens_with_h",
+      "model_code": "F_mount_29_million_lens_with_h",
+      "name": "F mount 29 million lens with high pixel full frame vision inspection",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/f_mount_29_million_lens_with_h",
+      "inquiry_url": "https://www.luxmv.com/contact?product=f_mount_29_million_lens_with_h&intent=datasheet&request=step"
+    },
+    {
+      "id": "8k_high_resolution_line_scan_l",
+      "model_code": "8K_high_resolution_line_scan_l",
+      "name": "8K high resolution line scan lenses vision inspection",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/8k_high_resolution_line_scan_l",
+      "inquiry_url": "https://www.luxmv.com/contact?product=8k_high_resolution_line_scan_l&intent=datasheet&request=step"
+    },
+    {
+      "id": "vs-lda",
+      "model_code": "VS-LDA",
+      "name": "VS-LDA Series VST",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/vs-lda",
+      "inquiry_url": "https://www.luxmv.com/contact?product=vs-lda&intent=datasheet&request=step"
+    },
+    {
+      "id": "sv-v",
+      "model_code": "SV-V",
+      "name": "SV-V Series VST Machine Vision Lens",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/sv-v",
+      "inquiry_url": "https://www.luxmv.com/contact?product=sv-v&intent=datasheet&request=step"
+    },
+    {
+      "id": "sv-1628h10m",
+      "model_code": "SV-1628H10M",
+      "name": "SV-1628H10M Series VST Machine Vision Lens",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/sv-1628h10m",
+      "inquiry_url": "https://www.luxmv.com/contact?product=sv-1628h10m&intent=datasheet&request=step"
+    },
+    {
+      "id": "sv-vm",
+      "model_code": "SV-VM",
+      "name": "SV-VM Series VST Machine Vision Lens",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/sv-vm",
+      "inquiry_url": "https://www.luxmv.com/contact?product=sv-vm&intent=datasheet&request=step"
+    },
+    {
+      "id": "sv-h",
+      "model_code": "SV-H",
+      "name": "SV-H Series VST Machine Vision Lens",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/sv-h",
+      "inquiry_url": "https://www.luxmv.com/contact?product=sv-h&intent=datasheet&request=step"
+    },
+    {
+      "id": "vs-h1",
+      "model_code": "VS-H1",
+      "name": "VS-H1 Series VST Machine Vision Lens",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/vs-h1",
+      "inquiry_url": "https://www.luxmv.com/contact?product=vs-h1&intent=datasheet&request=step"
+    },
+    {
+      "id": "diffuse",
+      "model_code": "Diffuse",
+      "name": "Diffuse",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/diffuse",
+      "inquiry_url": "https://www.luxmv.com/contact?product=diffuse&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ip-light",
+      "model_code": "LXV-IP",
+      "name": "Waterproof / Dustproof Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-ip-light",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ip-light&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-sht",
+      "model_code": "LXV-SHT",
+      "name": "Synchronous Control Module",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-sht",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-sht&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-3apc",
+      "model_code": "LXV-3APC",
+      "name": "3APC Analog Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-3apc",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-3apc&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-customized-series",
+      "model_code": "LXV-CUSTOM",
+      "name": "Customized Lighting Series",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-customized-series",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-customized-series&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-application-cases",
+      "model_code": "LXV-APPLICATIONS",
+      "name": "Machine Vision Application Cases",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-application-cases",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-application-cases&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-controller-selection-guide",
+      "model_code": "LXV-CONTROLLER-GUIDE",
+      "name": "Machine Vision Controller Selection Reference",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-controller-selection-guide",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-controller-selection-guide&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ckl",
+      "model_code": "LXV-CKL",
+      "name": "Programmable Stripe Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-ckl",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ckl&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-ckl-fv",
+      "model_code": "LXV-CKL/FV",
+      "name": "Programmable Coaxial Stripe Light",
+      "category": "",
+      "families": [
+        "coaxial-lights"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-ckl-fv",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-ckl-fv&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-photometric-stereo",
+      "model_code": "LXV-BRF-XG",
+      "name": "Photometric Stereo Lighting Series",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-photometric-stereo",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-photometric-stereo&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-aoi40q-217",
+      "model_code": "LXV-AOI40Q",
+      "name": "40-Zone Programmable AOI Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-aoi40q-217",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-aoi40q-217&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-lf-gs",
+      "model_code": "LXV-LF/GS",
+      "name": "Grating Flat Diffuse Light",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-lf-gs",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-lf-gs&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-cg-xtgl-500w",
+      "model_code": "LXV-CG-XTGL",
+      "name": "500 W Fiber-Optic Light Source",
+      "category": "",
+      "families": [],
+      "url": "https://www.luxmv.com/product/lxv-cg-xtgl-500w",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-cg-xtgl-500w&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-pdgz-l",
+      "model_code": "LXV-PDGZ-L",
+      "name": "Time-Division Lighting Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-pdgz-l",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-pdgz-l&intent=datasheet&request=step"
+    },
+    {
+      "id": "lxv-peb",
+      "model_code": "LXV-PEB",
+      "name": "Six-Channel Programmable Controller",
+      "category": "",
+      "families": [
+        "controllers"
+      ],
+      "url": "https://www.luxmv.com/product/lxv-peb",
+      "inquiry_url": "https://www.luxmv.com/contact?product=lxv-peb&intent=datasheet&request=step"
+    }
+  ]
+}

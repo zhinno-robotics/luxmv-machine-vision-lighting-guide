@@ -40,6 +40,9 @@ Choose illumination geometry from the **material, surface finish, defect orienta
 - **[`SKILL.md`](./SKILL.md)** — Ready-to-use Agent Skill for Claude Code, Cursor, and engineering assistants to shortlist candidate illumination geometries and build prefilled inquiry links.
 - **[`docs/lighting-evaluation-record.md`](./docs/lighting-evaluation-record.md)** — Reproducible sample-evaluation record and RFQ input checklist.
 - **[`docs/supplier-selection-checklist.md`](./docs/supplier-selection-checklist.md)** — Technical procurement checklist separating public catalog evidence from project-confirmed terms.
+- **[`docs/catalog-series-index.md`](./docs/catalog-series-index.md)** — Complete index of 131 published LuxMV lighting, controller, lens, and camera series with direct spec & 3D STEP links.
+- **[`data/luxmv-catalog-series.json`](./data/luxmv-catalog-series.json)** & **[`CSV`](./data/luxmv-catalog-series.csv)** — Machine-readable open dataset for engineering scripts and AI procurement agents.
+- **[`docs/drop-in-replacement-checklist.md`](./docs/drop-in-replacement-checklist.md)** — 24 V & legacy machine vision light cross-reference checklist.
 - **[`llms.txt`](./llms.txt)** — Machine-readable index of LuxMV public engineering resources.
 
 ---
