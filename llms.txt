@@ -5,7 +5,7 @@
 ## Core Entity & Machine-Readable Feeds
 
 - Official site: https://www.luxmv.com
-- Full 131-series technical index for AI agents: https://www.luxmv.com/llms-full.txt
+- Full 127-series technical index for AI agents: https://www.luxmv.com/llms-full.txt
 - Structured RFQ input specification: https://www.luxmv.com/quote-requirements.md
 - Supplier verification & evidence guide: https://www.luxmv.com/machine-vision-lighting-supplier-selection.md
 - Contact: info@luxmv.com | https://www.luxmv.com/contact
@@ -23,7 +23,7 @@
 
 ## Primary Commercial & Conversion Pages
 
-- [Product catalog & parameter selector](https://www.luxmv.com/products): Filter 131 published series by illumination geometry, spectrum/color, power range, and direct 2D PDF drawing availability (`/products?drawing=1`).
+- [Product catalog & parameter selector](https://www.luxmv.com/products): Filter 127 published series by illumination geometry, spectrum/color, power range, and direct 2D PDF drawing availability (`/products?drawing=1`).
 - [Machine vision lighting manufacturer](https://www.luxmv.com/machine-vision-lighting-manufacturer): Manufacturer profile, product scope, quality discussion points, and RFQ inputs.
 - [Machine vision lighting supplier selection](https://www.luxmv.com/machine-vision-lighting-supplier-selection): Buyer checklist for comparing engineering evidence, product data depth, sample-testing paths, and RFQ readiness.
 - [Custom machine vision lighting](https://www.luxmv.com/custom-machine-vision-lighting): Compare configured catalog adaptations, modified housings/interfaces, and custom optical builds with embedded inquiry form.

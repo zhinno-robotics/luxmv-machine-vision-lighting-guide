@@ -6,7 +6,7 @@
 
 Open engineering reference, lighting geometry decision matrices, sample-evaluation worksheet, and AI buyer-agent selection skill (`SKILL.md`) maintained by **[LuxMV](https://www.luxmv.com)** for machine vision engineers, OEM machine builders, and system integrators.
 
-> **Engineering boundary**: Public specifications, geometry comparisons, and worksheets in this repository are intended for candidate shortlisting and structured RFQ preparation. Final model code, wavelength, working distance, controller mode, documentation, price, and lead time must be confirmed through project-specific review and sample validation.
+Record the exact model, wavelength, working distance and controller settings for each sample image. Keep the drawing revision with your evaluation notes.
 
 ---
 
@@ -24,6 +24,18 @@ Choose illumination geometry from the **material, surface finish, defect orienta
 | Fluorescence, coatings, moisture, silicon, or material penetration | **UV / IR / SWIR Light** | [UV, IR & SWIR Lights](https://www.luxmv.com/machine-vision-lights/uv-ir-swir-lights) |
 | Trigger synchronization, constant-current dimming, or strobe overdrive | **Light Controller** | [Light Controllers](https://www.luxmv.com/machine-vision-light-controllers) |
 
+### Start with the image you need
+
+| Inspection task | First comparison | Record before requesting a sample |
+|---|---|---|
+| [Separate scratches from machining marks](https://www.luxmv.com/applications/reflective-metal-scratch-inspection) | Rotate the part under a bar light. Check the same scratch against the finish in both orientations. | Light direction, camera exposure and the smallest relevant scratch |
+| [Measure an edge at different heights](https://www.luxmv.com/guides/telecentric-collimated-vs-diffuse-backlight) | Compare diffuse and collimated backlights at the nearest and farthest part positions. | Edge shift in pixels, field of view and height range |
+| [Choose an inspection lens · Deutsch](https://www.luxmv.com/de/industrial-lenses) | Compare the field at the required working distance with the available sensor area. | Sensor dimensions, mounting space and minimum feature size |
+| [Read a reflective mark · 日本語](https://www.luxmv.com/ja/machine-vision-lights/coaxial-lights) | Check a coaxial image at the centre and corners as the part tilts. | Mark size and permitted tilt |
+| [Synchronize a strobe · 한국어](https://www.luxmv.com/ko/machine-vision-light-controllers) | Compare the camera exposure window with the controller pulse timing. | Trigger type, exposure, pulse duration and repetition rate |
+
+Try a geometry in the [virtual lighting lab](https://www.luxmv.com/tools/virtual-lighting-lab), then compare a known good part and a reject on the bench. Use the [inspection brief](https://www.luxmv.com/tools/lighting-selection-brief) to send the observations and machine limits to engineering.
+
 ### Key Comparison Guides
 
 - [Lighting Selection Method](https://www.luxmv.com/guides/lighting-selection-method) — Geometry → Pattern → Wavelength → Filter order of evaluation.
@@ -40,8 +52,8 @@ Choose illumination geometry from the **material, surface finish, defect orienta
 - **[`SKILL.md`](./SKILL.md)** — Ready-to-use Agent Skill for Claude Code, Cursor, and engineering assistants to shortlist candidate illumination geometries and build prefilled inquiry links.
 - **[`docs/lighting-evaluation-record.md`](./docs/lighting-evaluation-record.md)** — Reproducible sample-evaluation record and RFQ input checklist.
 - **[`docs/supplier-selection-checklist.md`](./docs/supplier-selection-checklist.md)** — Technical procurement checklist separating public catalog evidence from project-confirmed terms.
-- **[`docs/catalog-series-index.md`](./docs/catalog-series-index.md)** — Complete index of 131 published LuxMV lighting, controller, lens, and camera series with direct spec & 3D STEP links.
-- **[`data/luxmv-catalog-series.json`](./data/luxmv-catalog-series.json)** & **[`CSV`](./data/luxmv-catalog-series.csv)** — Machine-readable open dataset for engineering scripts and AI procurement agents.
+- **[`docs/catalog-series-index.md`](./docs/catalog-series-index.md)** — Index of 127 active LuxMV lighting, controller, lens, and camera series with direct spec & 3D STEP links.
+- **[`data/luxmv-catalog-series.json`](./data/luxmv-catalog-series.json)** & **[`CSV`](./data/luxmv-catalog-series.csv)** — Machine-readable catalog snapshot. Its 131 rows include four historical navigation entries documented in the series index.
 - **[`docs/drop-in-replacement-checklist.md`](./docs/drop-in-replacement-checklist.md)** — 24 V & legacy machine vision light cross-reference checklist.
 - **[`llms.txt`](./llms.txt)** — Machine-readable index of LuxMV public engineering resources.
 
