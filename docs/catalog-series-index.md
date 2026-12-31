@@ -1,10 +1,10 @@
-# LuxMV Machine Vision Lighting & Optical Series Index (131 Published Series)
+# LuxMV Machine Vision Lighting & Optical Series Index (127 Product Pages)
 
 Maintained by [LuxMV](https://www.luxmv.com) (Shenzhen, China — industrial machine vision LED lighting and controller manufacturer). Use this index to locate series specification pages, ungated 2D dimensional PDFs, and 3D STEP CAD request links.
 
 | Family / Group | Series Count |
 |---|---:|
-| `other` | 49 |
+| `other` | 45 |
 | `line-scan-lights` | 18 |
 | `backlights` | 16 |
 | `controllers` | 12 |
@@ -14,7 +14,7 @@ Maintained by [LuxMV](https://www.luxmv.com) (Shenzhen, China — industrial mac
 | `uv-ir-swir-lights` | 5 |
 | `dome-lights` | 4 |
 
-## other (49)
+## other (45)
 
 | Series Code | Product Name | Specification Page | 3D STEP Request |
 |---|---|---|---|
@@ -57,11 +57,7 @@ Maintained by [LuxMV](https://www.luxmv.com) (Shenzhen, China — industrial mac
 | `SV-VM` | SV-VM Series VST Machine Vision Lens | [Specs & 2D PDF](https://www.luxmv.com/product/sv-vm) | [Request 3D STEP](https://www.luxmv.com/contact?product=sv-vm&intent=datasheet&request=step) |
 | `SV-H` | SV-H Series VST Machine Vision Lens | [Specs & 2D PDF](https://www.luxmv.com/product/sv-h) | [Request 3D STEP](https://www.luxmv.com/contact?product=sv-h&intent=datasheet&request=step) |
 | `VS-H1` | VS-H1 Series VST Machine Vision Lens | [Specs & 2D PDF](https://www.luxmv.com/product/vs-h1) | [Request 3D STEP](https://www.luxmv.com/contact?product=vs-h1&intent=datasheet&request=step) |
-| `Diffuse` | Diffuse | [Specs & 2D PDF](https://www.luxmv.com/product/diffuse) | [Request 3D STEP](https://www.luxmv.com/contact?product=diffuse&intent=datasheet&request=step) |
 | `LXV-IP` | Waterproof / Dustproof Light | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-ip-light) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-ip-light&intent=datasheet&request=step) |
-| `LXV-CUSTOM` | Customized Lighting Series | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-customized-series) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-customized-series&intent=datasheet&request=step) |
-| `LXV-APPLICATIONS` | Machine Vision Application Cases | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-application-cases) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-application-cases&intent=datasheet&request=step) |
-| `LXV-CONTROLLER-GUIDE` | Machine Vision Controller Selection Reference | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-controller-selection-guide) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-controller-selection-guide&intent=datasheet&request=step) |
 | `LXV-CKL` | Programmable Stripe Light | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-ckl) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-ckl&intent=datasheet&request=step) |
 | `LXV-BRF-XG` | Photometric Stereo Lighting Series | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-photometric-stereo) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-photometric-stereo&intent=datasheet&request=step) |
 | `LXV-AOI40Q` | 40-Zone Programmable AOI Light | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-aoi40q-217) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-aoi40q-217&intent=datasheet&request=step) |
@@ -190,3 +186,11 @@ Maintained by [LuxMV](https://www.luxmv.com) (Shenzhen, China — industrial mac
 | `LXV-2LFX` | Flat Dome Light | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-2lfx) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-2lfx&intent=datasheet&request=step) |
 | `LXV-DM` | Dome Diffuse Light | [Specs & 2D PDF](https://www.luxmv.com/product/lxv-dm) | [Request 3D STEP](https://www.luxmv.com/contact?product=lxv-dm&intent=datasheet&request=step) |
 
+## Related resources
+
+Four historical rows in the downloadable catalog point to these resources. For a model drawing, use one of the product pages above.
+
+- [Diffusers and optical accessories](https://www.luxmv.com/machine-vision-optical-accessories)
+- [Lighting applications](https://www.luxmv.com/applications)
+- [Controller selection](https://www.luxmv.com/machine-vision-light-controllers)
+- [Custom lighting](https://www.luxmv.com/custom-machine-vision-lighting)
