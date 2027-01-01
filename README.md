@@ -30,11 +30,16 @@ Choose illumination geometry from the **material, surface finish, defect orienta
 |---|---|---|
 | [Separate scratches from machining marks](https://www.luxmv.com/applications/reflective-metal-scratch-inspection) | Rotate the part under a bar light. Check the same scratch against the finish in both orientations. | Light direction, camera exposure and the smallest relevant scratch |
 | [Measure an edge at different heights](https://www.luxmv.com/guides/telecentric-collimated-vs-diffuse-backlight) | Compare diffuse and collimated backlights at the nearest and farthest part positions. | Edge shift in pixels, field of view and height range |
+| [Read a direct part mark on a shaft](https://www.luxmv.com/applications/laser-etched-dpm-code-reading-lighting) | Compare a grazing ring and a diffuse dome at the same three rotation angles. | First reads, no-reads and misreads at each angle |
+| [Check vial fill height](https://www.luxmv.com/applications/transparent-glass-ampoule-fill-level-lighting) | Image known levels at the centre and both sides of the guide rail. | Meniscus reference and largest absolute error in mm |
+| [Inspect electrode foil or a tab weld](https://www.luxmv.com/applications/ev-battery-foil-tab-weld-inspection-lighting) | Check the web exposure budget and compare weld images from opposite directions. | Line rate, motion smear and the smallest visible defect |
 | [Choose an inspection lens · Deutsch](https://www.luxmv.com/de/industrial-lenses) | Compare the field at the required working distance with the available sensor area. | Sensor dimensions, mounting space and minimum feature size |
 | [Read a reflective mark · 日本語](https://www.luxmv.com/ja/machine-vision-lights/coaxial-lights) | Check a coaxial image at the centre and corners as the part tilts. | Mark size and permitted tilt |
 | [Synchronize a strobe · 한국어](https://www.luxmv.com/ko/machine-vision-light-controllers) | Compare the camera exposure window with the controller pulse timing. | Trigger type, exposure, pulse duration and repetition rate |
 
 Try a geometry in the [virtual lighting lab](https://www.luxmv.com/tools/virtual-lighting-lab), then compare a known good part and a reject on the bench. Use the [inspection brief](https://www.luxmv.com/tools/lighting-selection-brief) to send the observations and machine limits to engineering.
+
+Use the [bench comparison sheets](./docs/inspection-comparison-records.md) to record repeatable tests for marks, liquid levels and moving foil. Each sheet includes a worked calculation and blank rows to copy into a project record.
 
 ### Key Comparison Guides
 
@@ -65,7 +70,7 @@ Try a geometry in the [virtual lighting lab](https://www.luxmv.com/tools/virtual
 - **Ungated 2D Dimensional PDFs**: https://www.luxmv.com/products?drawing=1
 - **FOV & Working-Distance Calculator**: https://www.luxmv.com/tools/fov-wd-calculator
 - **RFQ Lighting Selection Brief Builder**: https://www.luxmv.com/tools/lighting-selection-brief
-- **Application Reference Library (12 Industries/Tasks)**: https://www.luxmv.com/applications
+- **Application Reference Library**: https://www.luxmv.com/applications
 
 ---
 
