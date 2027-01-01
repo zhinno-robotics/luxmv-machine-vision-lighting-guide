@@ -42,7 +42,7 @@
 ## Application Knowledge & Engineering Guides
 
 - [Dark-field vs. bright-field lighting guide](https://www.luxmv.com/guides/dark-field-vs-bright-field-lighting): Incident angle boundaries (0°–45° grazing scatter vs. 45°–90° specular return), defect matrix, and model mapping.
-- [Collimated & telecentric vs. diffuse backlight](https://www.luxmv.com/guides/telecentric-collimated-vs-diffuse-backlight): Penumbra blur (+-2 to +-3 px) vs. collimated sub-pixel edge transition (+-0.1 to +-0.3 px) and Fresnel diffraction control.
+- [Collimated & telecentric vs. diffuse backlight](https://www.luxmv.com/guides/telecentric-collimated-vs-diffuse-backlight): Compare edge spread and position at the limits of part travel with fixed camera settings. Record the field, lens, aperture, wavelength and reference dimension.
 - [M12 5-pin PNP vs. NPN strobe wiring](https://www.luxmv.com/guides/m12-pinout-pnp-npn-strobe-wiring): IEC 60947-5-2 connector color conventions, 0-10V dimming pin troubleshooting, and pulsed cable drop.
 - [365nm vs. 395nm UV conformal coating inspection](https://www.luxmv.com/guides/365nm-vs-395nm-uv-conformal-coating-inspection): Excitation efficiency, visible purple glare suppression, longpass filters, and IEC 62471 checks.
 - [SWIR wavelengths 1050nm to 1550nm selection](https://www.luxmv.com/guides/swir-wavelengths-1050-1200-1450-1550nm-selection): Silicon wafer transmission (1050-1200 nm), moisture absorption (1450 nm), and polymer penetration (1550 nm).
